@@ -6,5 +6,8 @@ A quick and dirty wiki to keep track of basic thoughts in a familiar format. I'm
 * Time Tracking - enabled Aha time tracking and logging
 * Custom Fields - No initial calls for a custom field. By using Features as Stories, it seems to cover most cases.
 
+# Hubspot Comments
+I created a developer account and also played around a bit inside the app to get an idea what information it had. At the end of the day, I opted to use the DEMO hapi key as there was way more information and I was having difficulty figuring out how to link the data I was inputting into the specific HAPI key that was being displayed in my developer account. Rather than fighting to get it all working there, I just used the DEMO data to build my stories and views off of.
+
 # Issues and Blockers
 A log of things that went wrong.
