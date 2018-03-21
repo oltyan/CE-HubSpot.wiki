@@ -1,7 +1,7 @@
 # Project Wiki
 A quick and dirty wiki to keep track of basic thoughts in a familiar format. I'm using this format for general notes and thoughts as opposed to the Ideas methods in Aha because there seems to be a lot of overhead to many of those components.
 
-#Flask and lack of CSS
+# Flask and lack of CSS
 I opted to try and use Python for this assignment, and Flask in particular, as I knew it was incredibly lightweight and we had used it in other projects I was involved with before. Of course, flask is REALLY light weight, and the lack of any HTML formatting was something that I wasn't able to address in the time I had. Tossing a front-end component library on top of things probably wouldn't be hard, but it was a rabbit hole I didn't have time for in this test.
 
 On the plus side I got to re-familiarize myself with Python a bit. I ultimately thought it wasn't a bad choice because I thought python would be a useful language to be more familiar with if I were to interact with the developers more.
@@ -21,4 +21,4 @@ I played around with a few different endpoints, but ultimately started to run ou
 # Issues and Blockers
 * Python Dicts very different than JavaScript Objects - As I was trying to finish up some stories, I re-remembered that traversing a python dictionary is very different than traversing a JavaScript object. Typically, I'd call content by browsing through the object, but the default object that the Requests library shoved data into was unfamiliar to me. Since I started in Flask, though, I decided to just figure out how the dictionary was structured. I used main.py to test out ways of pulling data from the Requests object, but it took way longer than I wanted to get that all sorted.
 * Didn't have SSH keys installed on my windows box at home, omg auth via password for each checkin is painful. Also setting up ssh keys in windows is painful. I'm not a huge fan of powershell.
-* I wasn't 100% sure exactly what type of stories would come out of an itegration. I wrote a few stories as if I were a consumer of the API data, but I think for CloudElements it probably makes more sense for "X endpoint is available". I created a story to reflect this, even though I didn't end up coding a test for that endpoint in my little flask site.
+* I wasn't 100% sure exactly what type of stories would come out of an itegration. I wrote a few stories as if I were a consumer of the API data, but I think for CloudElements it probably makes more sense for "X endpoint is available". I created a set of stories to reflect this, even though I didn't end up coding a test for that endpoint in my little flask site.
